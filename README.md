@@ -827,7 +827,7 @@ Manage cloud resources, deploy services, and operate infrastructure.
   `vercel` `deploy` `frontend`
 - **[Webprompter.ai MCP](https://webprompter.ai)** `Official` `TypeScript` — Deploy static sites and connect custom domains from coding agents over hosted MCP.  
   `hosting` `static-sites` `deploy` `domains` `remote`
-- **[while.sh](https://while.sh/en/docs/get-started/connect-your-agent/)** `Official` `TypeScript` — Deploy and share tools built with Claude or ChatGPT: your team, a client or everyone. Your AI agent deploys each tool with its PostgreSQL database, file storage and scheduled jobs, then reads its logs. Hosted in France, no sign-up. ([source](https://github.com/while-sh/while))  
+- **[while.sh](https://while.sh/en/docs/get-started/connect-your-agent/)** `Official` `TypeScript` — The platform that puts everyone's AI to work: access to your software, app hosting, your rules. Built and hosted in France by Nextmap. ([source](https://github.com/while-sh/while))  
   `paas` `deployment` `hosting` `postgres` `remote`
 
 <a id="communication-and-productivity"></a>
